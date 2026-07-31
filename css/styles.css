@@ -21,6 +21,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 body {
@@ -407,6 +408,10 @@ body {
     gap: 0.5rem;
 }
 
+.card-body > .mt-auto {
+    flex-wrap: wrap !important;
+}
+
 .project__repo:last-child {
     margin-right: 0;
 }
@@ -558,11 +563,10 @@ body {
     color: var(--color-accent);
     text-decoration: none;
     font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    display: inline-block;
     transition: color 0.2s;
     width: 100%;
+    word-break: break-word;
 }
 
 .certificate-item a:hover {
@@ -572,6 +576,8 @@ body {
 .certificate-item i {
     color: #e74c3c;
     font-size: 1.3rem;
+    margin-right: 0.5rem;
+    vertical-align: middle;
 }
 
 .section--testimonials {
