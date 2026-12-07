@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description"
+    content="Caso de estudio de proyecto — Portfolio de Lautaro Gregoraschuk Schmidt, Tecnología y Soluciones Digitales.">
+  <meta property="og:title" content="Caso de Estudio | Lautaro Gregoraschuk Schmidt">
+  <meta property="og:description"
+    content="Análisis del problema, objetivo, arquitectura y decisiones técnicas del proyecto.">
+  <meta property="og:type" content="article">
+  <title>Caso de Estudio | Lautaro Gregoraschuk Schmidt</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Encabezado contextual -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html#proyectos" class="detail-header__back">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19 12H5M11 6l-6 6 6 6" />
+        </svg>
+        <span>Volver al portfolio</span>
+      </a>
+
+      <span id="case-header-title" class="detail-header__center">SHIFT — Gestión de Turnos</span>
+
+      <a id="case-header-live" href="https://shifturnos.com" target="_blank" rel="noopener noreferrer"
+        class="btn btn--primary header-cta">
+        <span>Visitar sitio</span>
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 17L17 7M9 7h8v8" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero del caso de estudio -->
+    <section class="section section--hero">
+      <div class="container section__inner section__inner--compact">
+        <div class="case-hero-grid">
+          <div class="case-hero__content">
+            <span id="case-category" class="eyebrow">CASO DE ESTUDIO · PLATAFORMA WEB · PROCESOS</span>
+            <h1 id="case-title" class="type-display">SHIFT — Gestión de Turnos</h1>
+            <p id="case-summary" class="type-body-lg">
+              Descripción general del proyecto pendiente de completar. En este espacio se resumirá el contexto principal
+              de la aplicación, a quién está dirigida y el valor concreto que aporta.
+            </p>
+            <ul id="case-stack" class="chip-list chip-list--spacious"></ul>
+            <div class="hero-actions" style="padding-top: var(--gutter-xs);">
+              <a id="case-hero-live" href="https://shifturnos.com" target="_blank" rel="noopener noreferrer"
+                class="btn btn--primary btn--full-mobile">
+                <span id="case-hero-live-label">Visitar shifturnos.com</span>
+                <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="case-hero__media">
+            <img id="case-image" src="images/shift.png" alt="Captura de pantalla del proyecto" class="case-hero__img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problema, objetivo y solución -->
+    <section class="section">
+      <div class="container section__inner section__inner--compact">
+        <div class="case-two-col">
+          <article class="case-card">
+            <div class="case-card__top">
+              <span class="eyebrow">01 · PROBLEMA</span>
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M21 21l-4.35-4.35M11 8v3l2 2" />
+              </svg>
+            </div>
+            <h2 id="case-problem-title" class="type-headline-sm">Necesidad identificada</h2>
+            <p id="case-problem" class="type-body-md">
+              Detalle del problema pendiente de completar.
+            </p>
+          </article>
+
+          <article class="case-card">
+            <div class="case-card__top">
+              <span class="eyebrow">02 · OBJETIVO</span>
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="12" cy="12" r="1.5" />
+              </svg>
+            </div>
+            <h2 id="case-objective-title" class="type-headline-sm">Enfoque de solución</h2>
+            <p id="case-objective" class="type-body-md">
+              Objetivo principal pendiente de completar.
+            </p>
+          </article>
+        </div>
+
+        <article class="case-card">
+          <div class="case-card__top">
+            <span class="eyebrow eyebrow--secondary">03 · SOLUCIÓN</span>
+            <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M3 9h18M8 14h4M8 17h8" />
+            </svg>
+          </div>
+          <h2 id="case-solution-title" class="type-headline-sm">Solución implementada</h2>
+          <p id="case-solution" class="type-body-md">
+            Resumen de la solución pendiente de completar.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Arquitectura y decisiones técnicas -->
+    <section class="section">
+      <div class="container section__inner section__inner--compact">
+        <div class="section-header">
+          <span class="eyebrow">ARQUITECTURA E IMPLEMENTACIÓN</span>
+          <h2 class="type-headline-lg">Decisiones técnicas</h2>
+        </div>
+
+        <div class="case-diagram-card">
+          <div class="case-diagram-desktop">
+            <svg id="case-diagram-svg" viewBox="0 0 840 110" class="hero-svg" role="img"
+              aria-label="Flujo técnico de la arquitectura del proyecto">
+              <rect x="10" y="25" width="175" height="60" rx="10" fill="#17232D" stroke="#35C6D9" stroke-width="1.5" />
+              <text id="svg-step-title-0" x="97" y="51" text-anchor="middle" fill="#EAF1F4"
+                font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Interfaz de Usuario</text>
+              <text id="svg-step-sub-0" x="97" y="69" text-anchor="middle" fill="#A8B5BF"
+                font-family="Inter, sans-serif" font-size="11">Capa cliente y experiencia</text>
+
+              <line x1="185" y1="55" x2="225" y2="55" stroke="#35C6D9" stroke-width="1.5" />
+
+              <rect x="225" y="25" width="175" height="60" rx="10" fill="#17232D" stroke="#293949" stroke-width="1.5" />
+              <text id="svg-step-title-1" x="312" y="51" text-anchor="middle" fill="#EAF1F4"
+                font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Lógica y API</text>
+              <text id="svg-step-sub-1" x="312" y="69" text-anchor="middle" fill="#A8B5BF"
+                font-family="Inter, sans-serif" font-size="11">Reglas de negocio</text>
+
+              <line x1="400" y1="55" x2="440" y2="55" stroke="#6497B1" stroke-width="1.5" />
+
+              <rect x="440" y="25" width="175" height="60" rx="10" fill="#17232D" stroke="#293949" stroke-width="1.5" />
+              <text id="svg-step-title-2" x="527" y="51" text-anchor="middle" fill="#EAF1F4"
+                font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Persistencia</text>
+              <text id="svg-step-sub-2" x="527" y="69" text-anchor="middle" fill="#A8B5BF"
+                font-family="Inter, sans-serif" font-size="11">Base de datos y estado</text>
+
+              <line x1="615" y1="55" x2="655" y2="55" stroke="#35C6D9" stroke-width="1.5" />
+
+              <rect x="655" y="25" width="175" height="60" rx="10" fill="#00363D" stroke="#35C6D9" stroke-width="1.5" />
+              <text id="svg-step-title-3" x="742" y="51" text-anchor="middle" fill="#97F0FF"
+                font-family="Space Grotesk, sans-serif" font-size="13" font-weight="600">Integraciones</text>
+              <text id="svg-step-sub-3" x="742" y="69" text-anchor="middle" fill="#EAF1F4"
+                font-family="Inter, sans-serif" font-size="11">Servicios y automatización</text>
+            </svg>
+          </div>
+
+          <div id="case-diagram-mobile" class="case-diagram-mobile" aria-label="Flujo técnico del proyecto"></div>
+        </div>
+
+        <div id="case-decisions-grid" class="case-decisions-grid"></div>
+      </div>
+    </section>
+
+    <!-- Otros casos de estudio -->
+    <section class="section">
+      <div class="container section__inner section__inner--compact">
+        <div class="section-header">
+          <span class="eyebrow">SEGUIR EXPLORANDO</span>
+          <h2 class="type-headline-md">Otros casos de estudio</h2>
+        </div>
+        <div id="case-other-grid" class="case-other-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="type-body-sm">
+        © 2026 Lautaro Gregoraschuk Schmidt · Tecnología y Soluciones Digitales
+      </span>
+      <a href="index.html#proyectos" class="link-action link-action--primary">
+        <span>Explorar más proyectos</span>
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script defer src="js/projects-data.js"></script>
+  <script defer src="js/case-study.js"></script>
+</body>
+
+</html>

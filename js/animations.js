@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Typing effect en el título
     const title = document.querySelector('.hero__title');
     title.innerHTML = '';
-    typeEffect(title, 'Lautaro Gregoraschuk', 100);
+    typeEffect(title, 'Lautaro Gregoraschuk Schmidt', 100);
 
     // Animación para stack items
     const stackItems = document.querySelectorAll('.stack__item');

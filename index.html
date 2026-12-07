@@ -1,414 +1,1007 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Lautaro Gregoraschuk. Desarrollador Fullstack especializado en JavaScript/TypeScript, React, y NestJS.">
-    <meta property="og:title" content="Lautaro Gregoraschuk - Portfolio">
-    <meta property="og:description" content="Desarrollador Fullstack especializado en JavaScript/TypeScript, React, y NestJS.">
-    <meta property="og:type" content="website">
-    <title> Mi Portfolio </title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/styles.css" media="all">
-    <link rel="icon" href="images/logo.jpg" type="image/jpg">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <script src="https://unpkg.com/scroll-out/dist/scroll-out.min.js"></script>
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101820">
+  <meta name="description"
+    content="Portfolio de Lautaro Gregoraschuk Schmidt, estudiante avanzado de Ingeniería en Sistemas de Información. Análisis y optimización de procesos, automatización, integración de IA y desarrollo de soluciones digitales.">
+  <meta property="og:title" content="Lautaro Gregoraschuk Schmidt — Tecnología y Soluciones Digitales">
+  <meta property="og:description"
+    content="Transformo problemas en soluciones tecnológicas combinando análisis de procesos, automatización, inteligencia artificial y desarrollo de software.">
+  <meta property="og:type" content="website">
+  <title>Lautaro Gregoraschuk Schmidt — Tecnología y Soluciones Digitales</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    <header class="header">
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">LG</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Encabezado -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="#inicio" class="brand" aria-label="Lautaro Gregoraschuk Schmidt — Inicio">
+        <span class="brand__monogram" aria-hidden="true">LG</span>
+        <span class="brand__mobile-name">Lautaro Gregoraschuk Schmidt</span>
+        <span class="brand__desktop-text">
+          <span class="brand__desktop-title">Lautaro Gregoraschuk Schmidt</span>
+          <span class="brand__desktop-sub">Tecnología y Soluciones</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-desktop__link is-active" data-nav-link="inicio">Inicio</a>
+        <a href="#sobre-mi" class="nav-desktop__link" data-nav-link="sobre-mi">Sobre mí</a>
+        <a href="#que-hago" class="nav-desktop__link" data-nav-link="que-hago">Qué hago</a>
+        <a href="#tecnologias" class="nav-desktop__link" data-nav-link="tecnologias">Tecnologías</a>
+        <a href="#proyectos" class="nav-desktop__link" data-nav-link="proyectos">Proyectos</a>
+        <a href="#formacion" class="nav-desktop__link" data-nav-link="formacion">Formación</a>
+        <a href="#contacto" class="nav-desktop__link" data-nav-link="contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contacto" class="btn btn--primary header-cta">Conectemos</a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Abrir menú de navegación"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" data-menu-icon="open">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" data-menu-icon="close" hidden>
+            <path d="M6 6l12 12M18 6l-12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <nav class="container mobile-drawer__nav" aria-label="Menú móvil">
+        <a href="#inicio" class="mobile-drawer__link is-active" data-nav-link="inicio">Inicio</a>
+        <a href="#sobre-mi" class="mobile-drawer__link" data-nav-link="sobre-mi">Sobre mí</a>
+        <a href="#que-hago" class="mobile-drawer__link" data-nav-link="que-hago">Qué hago</a>
+        <a href="#tecnologias" class="mobile-drawer__link" data-nav-link="tecnologias">Tecnologías</a>
+        <a href="#proyectos" class="mobile-drawer__link" data-nav-link="proyectos">Proyectos</a>
+        <a href="#formacion" class="mobile-drawer__link" data-nav-link="formacion">Formación</a>
+        <a href="#contacto" class="mobile-drawer__link" data-nav-link="contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero -->
+    <section id="inicio" class="section section--hero">
+      <div class="container section__inner section__inner--hero">
+        <div class="hero-grid">
+          <div class="hero-editorial">
+            <div class="hero-badges">
+              <span class="chip chip--status">
+                <svg class="icon icon--sm icon--success" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M8.5 12.5l2.3 2.3 4.7-5.1" />
+                </svg>
+                <span>Abierto a nuevas oportunidades</span>
+              </span>
+              <span class="eyebrow">TECNOLOGÍA · PROCESOS · INNOVACIÓN</span>
+            </div>
+
+            <h1 class="type-display">
+              Transformo problemas en soluciones tecnológicas.
+            </h1>
+
+            <p class="type-body-lg hero-subtitle">
+              Combino análisis de procesos, automatización, inteligencia artificial y desarrollo de software para
+              diseñar e implementar soluciones que generan valor.
+            </p>
+
+            <p class="hero-manifesto">
+              Entender. Optimizar. Automatizar. Construir.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#proyectos" class="btn btn--primary btn--full-mobile">
+                <span>Explorar proyectos</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 5v14M6 13l6 6 6-6" />
+                </svg>
+              </a>
+              <a href="#sobre-mi" class="btn btn--secondary btn--full-mobile">
+                <span>Conocer más sobre mí</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-diagram-card">
+              <div class="hero-diagram-card__head">
+                <span class="type-mono-sm" style="color: var(--color-on-surface-variant);">ARQUITECTURA DE
+                  SOLUCIÓN</span>
+                <span class="type-label-md" style="color: var(--color-primary);">Flujo conectado</span>
+              </div>
+
+              <div class="hero-diagram-svg-wrap">
+                <svg viewBox="0 0 420 230" class="hero-svg" role="group"
+                  aria-label="Diagrama interactivo de conexión entre análisis de procesos, automatización e IA, desarrollo de software e integración de sistemas">
+                  <path d="M 95 60 L 210 60 L 210 115" fill="none" stroke="#293949" stroke-width="2" />
+                  <path d="M 325 60 L 210 60" fill="none" stroke="#293949" stroke-width="2" />
+                  <path d="M 210 115 L 95 170" fill="none" stroke="#35C6D9" stroke-width="2" stroke-dasharray="4 4" />
+                  <path d="M 210 115 L 325 170" fill="none" stroke="#6497B1" stroke-width="2" stroke-dasharray="4 4" />
+
+                  <rect x="150" y="92" width="120" height="46" rx="10" fill="#17232D" stroke="#35C6D9"
+                    stroke-width="1.5" />
+                  <text x="210" y="113" text-anchor="middle" fill="#EAF1F4" font-family="Space Grotesk, sans-serif"
+                    font-size="12" font-weight="600">Problema Real</text>
+                  <text x="210" y="129" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                    font-size="10">Análisis + Criterio</text>
+
+                  <g class="hero-node" data-node="procesos" tabindex="0" role="button" aria-pressed="false"
+                    aria-label="Procesos: mapeo y mejora">
+                    <rect x="20" y="34" width="130" height="48" rx="10" fill="#1B2835" stroke="#35C6D9"
+                      stroke-width="1.5" />
+                    <text x="85" y="55" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                      font-size="11" font-weight="600">Procesos</text>
+                    <text x="85" y="71" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                      font-size="10">Mapeo y mejora</text>
+                  </g>
+
+                  <g class="hero-node" data-node="ia" tabindex="0" role="button" aria-pressed="false"
+                    aria-label="Automatización e IA: flujos inteligentes">
+                    <rect x="270" y="34" width="130" height="48" rx="10" fill="#1B2835" stroke="#6497B1"
+                      stroke-width="1.5" />
+                    <text x="335" y="55" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                      font-size="11" font-weight="600">Automatización &amp; IA</text>
+                    <text x="335" y="71" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                      font-size="10">Flujos inteligentes</text>
+                  </g>
+
+                  <g class="hero-node" data-node="software" tabindex="0" role="button" aria-pressed="false"
+                    aria-label="Software y UI: aplicaciones web">
+                    <rect x="20" y="150" width="130" height="48" rx="10" fill="#1B2835" stroke="#293949"
+                      stroke-width="1.5" />
+                    <text x="85" y="171" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                      font-size="11" font-weight="600">Software &amp; UI</text>
+                    <text x="85" y="187" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                      font-size="10">Aplicaciones web</text>
+                  </g>
+
+                  <g class="hero-node" data-node="integracion" tabindex="0" role="button" aria-pressed="false"
+                    aria-label="APIs y Datos: sistemas conectados">
+                    <rect x="270" y="150" width="130" height="48" rx="10" fill="#1B2835" stroke="#293949"
+                      stroke-width="1.5" />
+                    <text x="335" y="171" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                      font-size="11" font-weight="600">APIs &amp; Datos</text>
+                    <text x="335" y="187" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                      font-size="10">Sistemas conectados</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="hero-mobile-nodes" role="group" aria-label="Flujo de solución interactivo">
+                <button type="button" class="hero-mobile-node hero-mobile-node--primary" data-node="procesos"
+                  aria-pressed="false">
+                  <span class="hero-mobile-node__title">1. Procesos</span>
+                  <span class="hero-mobile-node__sub">Análisis</span>
                 </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto">
-                        <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">Sobre mí</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav_skills">Habilidades</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav_projects">Proyectos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#certificates" data-i18n="nav_certs">Certificados</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contacto</a></li>
-                        <li class="nav-item ms-lg-3 d-flex align-items-center"><a class="nav-link fw-bold" href="#" id="lang-toggle" style="padding: 0.25rem 0.5rem; border: 1px solid rgba(255,255,255,0.5); border-radius: 4px; font-size: 0.85rem;">EN</a></li>
-                    </ul>
+                <button type="button" class="hero-mobile-node hero-mobile-node--secondary" data-node="ia"
+                  aria-pressed="false">
+                  <span class="hero-mobile-node__title">2. Automatización</span>
+                  <span class="hero-mobile-node__sub">Flujos e IA</span>
+                </button>
+                <button type="button" class="hero-mobile-node" data-node="software" aria-pressed="false">
+                  <span class="hero-mobile-node__title">3. Software</span>
+                  <span class="hero-mobile-node__sub">Apps y UI</span>
+                </button>
+                <button type="button" class="hero-mobile-node" data-node="integracion" aria-pressed="false">
+                  <span class="hero-mobile-node__title">4. Integración</span>
+                  <span class="hero-mobile-node__sub">APIs y datos</span>
+                </button>
+              </div>
+
+              <div class="hero-readout" aria-live="polite">
+                <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 2px;">
+                  <circle cx="12" cy="12" r="2.5" />
+                  <circle cx="5" cy="6" r="2" />
+                  <circle cx="19" cy="6" r="2" />
+                  <circle cx="5" cy="18" r="2" />
+                  <circle cx="19" cy="18" r="2" />
+                  <path d="M6.7 7.3L10.2 10.3M17.3 7.3L13.8 10.3M6.7 16.7L10.2 13.7M17.3 16.7L13.8 13.7" />
+                </svg>
+                <div class="hero-readout__body">
+                  <span id="hero-node-title" class="hero-readout__title">Enfoque integral de punta a punta</span>
+                  <p id="hero-node-desc" class="type-body-sm">
+                    Seleccioná cualquier nodo del diagrama para explorar cómo cada disciplina se conecta en una solución
+                    funcional.
+                  </p>
                 </div>
+              </div>
             </div>
-        </nav>
-    </header>
-    <main class="main">
-        <section id="about" class="hero" data-animate>
-            <div class="hero__content">
-                <img src="./images/profile.jpg" alt="Lautaro Gregoraschuk" class="hero__profile-img animate-pop">
-                <h1 class="hero__title">Lautaro Gregoraschuk</h1>
-                <p class="hero__subtitle" data-i18n="hero_subtitle">Estudiante Avanzado de Ingeniería en Sistemas</p>
-                <p class="hero__desc">
-                    <span data-i18n="hero_desc_1">Especializado en el ecosistema JavaScript/TypeScript (React, NestJS) y en el desarrollo de APIs robustas.</span><br>
-                    <span data-i18n="hero_desc_2">Integro la Inteligencia Artificial como herramienta clave para optimizar el desarrollo y la investigación.</span><br>
-                    <span data-i18n="hero_desc_3">Busco oportunidades para trabajar y seguir creciendo en TI.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="section">
+      <div class="container section__inner">
+        <div class="about-intro">
+          <div class="about-intro__head">
+            <span class="eyebrow">SOBRE MÍ</span>
+            <h2 class="type-headline-lg">
+              Más que desarrollar software, me interesa resolver problemas.
+            </h2>
+          </div>
+          <div class="about-intro__copy">
+            <p class="type-body-lg">
+              Soy Lautaro Gregoraschuk Schmidt, estudiante avanzado de Ingeniería en Sistemas de Información. Me
+              interesa comprender cómo funcionan los procesos, identificar oportunidades de mejora y utilizar la
+              tecnología como herramienta para transformar ideas y necesidades en soluciones concretas.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <svg class="icon icon--lg icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M9.5 3a5.5 5.5 0 0 0-4.9 8A4.5 4.5 0 0 0 7 19h2.5V3zM14.5 3a5.5 5.5 0 0 1 4.9 8A4.5 4.5 0 0 1 17 19h-2.5V3z" />
+              <path d="M9.5 9h5M9.5 14h5" />
+            </svg>
+            <div class="pillar-card__body">
+              <h3 class="type-headline-sm">Pensamiento analítico</h3>
+              <p class="type-body-md">
+                Comprender requerimientos, procesos, sistemas y problemas antes de decidir cómo resolverlos.
+              </p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <svg class="icon icon--lg icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M14.7 9.3a3 3 0 0 0-4.1 4.1L8 16l.7.7 2.6-2.6a3 3 0 0 0 4.1-4.1l-1.5 1.5-1.2-1.2 1.5-1.5z" />
+            </svg>
+            <div class="pillar-card__body">
+              <h3 class="type-headline-sm">Implementación tecnológica</h3>
+              <p class="type-body-md">
+                Seleccionar y combinar las tecnologías, herramientas y plataformas adecuadas para cada situación.
+              </p>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <svg class="icon icon--lg icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+              <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+            </svg>
+            <div class="pillar-card__body">
+              <h3 class="type-headline-sm">Aprendizaje continuo</h3>
+              <p class="type-body-md">
+                Explorar nuevas tecnologías, automatizaciones y herramientas de IA para mejorar cómo se diseñan las
+                soluciones.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué hago -->
+    <section id="que-hago" class="section">
+      <div class="container section__inner">
+        <div class="section-header">
+          <span class="eyebrow">QUÉ HAGO</span>
+          <h2 class="type-headline-lg">Cómo abordo la tecnología</h2>
+          <p class="type-body-md">
+            Cuatro pilares complementarios que conectan el entendimiento del problema con la ejecución técnica.
+          </p>
+        </div>
+
+        <div class="areas-grid">
+          <article class="area-card area-card--primary">
+            <div class="area-card__content">
+              <div class="area-card__top">
+                <span class="eyebrow">A · PROCESOS</span>
+                <svg class="icon icon--lg icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="4" width="6" height="5" rx="1" />
+                  <rect x="15" y="4" width="6" height="5" rx="1" />
+                  <rect x="15" y="15" width="6" height="5" rx="1" />
+                  <path d="M9 6.5h6M12 6.5v11h3" />
+                </svg>
+              </div>
+              <h3 class="type-headline-sm">Análisis y Optimización de Procesos</h3>
+              <p class="type-body-md">
+                Comprender procesos, analizar necesidades y detectar oportunidades para mejorar la eficiencia y la
+                organización.
+              </p>
+            </div>
+            <div class="area-card__schematic">
+              <svg viewBox="0 0 360 56" class="hero-svg" aria-hidden="true">
+                <rect x="4" y="12" width="84" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="46" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Relevamiento</text>
+                <line x1="88" y1="28" x2="128" y2="28" stroke="#35C6D9" stroke-width="1.5" />
+                <rect x="128" y="12" width="96" height="32" rx="6" fill="#1B2835" stroke="#35C6D9" />
+                <text x="176" y="32" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                  font-size="10">Cuello de botella</text>
+                <line x1="224" y1="28" x2="264" y2="28" stroke="#35C6D9" stroke-width="1.5" />
+                <rect x="264" y="12" width="92" height="32" rx="6" fill="#00363D" stroke="#35C6D9" />
+                <text x="310" y="32" text-anchor="middle" fill="#97F0FF" font-family="Inter, sans-serif"
+                  font-size="10">Flujo optimizado</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="area-card area-card--secondary">
+            <div class="area-card__content">
+              <div class="area-card__top">
+                <span class="eyebrow eyebrow--secondary">B · AUTOMATIZACIÓN &amp; IA</span>
+                <svg class="icon icon--lg icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" />
+                </svg>
+              </div>
+              <h3 class="type-headline-sm">Automatización e Inteligencia Artificial</h3>
+              <p class="type-body-md">
+                Explorar e implementar automatizaciones e integrar herramientas de inteligencia artificial para
+                simplificar tareas y potenciar flujos de trabajo.
+              </p>
+            </div>
+            <div class="area-card__schematic">
+              <svg viewBox="0 0 360 56" class="hero-svg" aria-hidden="true">
+                <rect x="4" y="12" width="84" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="46" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Evento</text>
+                <line x1="88" y1="28" x2="128" y2="28" stroke="#6497B1" stroke-width="1.5" />
+                <rect x="128" y="12" width="96" height="32" rx="6" fill="#003547" stroke="#6497B1" />
+                <text x="176" y="32" text-anchor="middle" fill="#BFE9FF" font-family="Inter, sans-serif"
+                  font-size="10">Procesamiento IA</text>
+                <line x1="224" y1="28" x2="264" y2="28" stroke="#6497B1" stroke-width="1.5" />
+                <rect x="264" y="12" width="92" height="32" rx="6" fill="#1B2835" stroke="#6497B1" />
+                <text x="310" y="32" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                  font-size="10">Acción automática</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="area-card area-card--primary">
+            <div class="area-card__content">
+              <div class="area-card__top">
+                <span class="eyebrow">C · SOFTWARE</span>
+                <svg class="icon icon--lg icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 9h18M8 14h4M8 17h8" />
+                </svg>
+              </div>
+              <h3 class="type-headline-sm">Software y Soluciones Digitales</h3>
+              <p class="type-body-md">
+                Diseñar y desarrollar aplicaciones, plataformas y herramientas digitales adaptadas a necesidades
+                concretas.
+              </p>
+            </div>
+            <div class="area-card__schematic">
+              <svg viewBox="0 0 360 56" class="hero-svg" aria-hidden="true">
+                <rect x="4" y="12" width="104" height="32" rx="6" fill="#1B2835" stroke="#35C6D9" />
+                <text x="56" y="32" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                  font-size="10">Interfaz Web / UX</text>
+                <line x1="108" y1="28" x2="140" y2="28" stroke="#293949" stroke-width="1.5" />
+                <rect x="140" y="12" width="100" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="190" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Lógica &amp; API</text>
+                <line x1="240" y1="28" x2="268" y2="28" stroke="#293949" stroke-width="1.5" />
+                <rect x="268" y="12" width="88" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="312" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Base de datos</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="area-card area-card--secondary">
+            <div class="area-card__content">
+              <div class="area-card__top">
+                <span class="eyebrow eyebrow--secondary">D · INTEGRACIÓN</span>
+                <svg class="icon icon--lg icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="3" width="6" height="5" rx="1" />
+                  <rect x="3" y="16" width="6" height="5" rx="1" />
+                  <rect x="15" y="16" width="6" height="5" rx="1" />
+                  <path d="M12 8v4M6 16v-4h12v4" />
+                </svg>
+              </div>
+              <h3 class="type-headline-sm">Integración de Sistemas</h3>
+              <p class="type-body-md">
+                Conectar plataformas, servicios, bases de datos y herramientas para construir soluciones tecnológicas
+                integradas.
+              </p>
+            </div>
+            <div class="area-card__schematic">
+              <svg viewBox="0 0 360 56" class="hero-svg" aria-hidden="true">
+                <rect x="4" y="12" width="90" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="49" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Servicios REST</text>
+                <line x1="94" y1="28" x2="132" y2="28" stroke="#6497B1" stroke-width="1.5" />
+                <rect x="132" y="12" width="96" height="32" rx="6" fill="#1B2835" stroke="#6497B1" />
+                <text x="180" y="32" text-anchor="middle" fill="#EAF1F4" font-family="Inter, sans-serif"
+                  font-size="10">Orquestación</text>
+                <line x1="228" y1="28" x2="266" y2="28" stroke="#6497B1" stroke-width="1.5" />
+                <rect x="266" y="12" width="90" height="32" rx="6" fill="#1B2835" stroke="#293949" />
+                <text x="311" y="32" text-anchor="middle" fill="#A8B5BF" font-family="Inter, sans-serif"
+                  font-size="10">Datos unificados</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tecnologías -->
+    <section id="tecnologias" class="section">
+      <div class="container section__inner">
+        <div class="section-header">
+          <span class="eyebrow">ECOSISTEMA TÉCNICO</span>
+          <h2 class="type-headline-lg">Herramientas para construir soluciones</h2>
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-card">
+            <div class="tech-card__head">
+              <h3 class="type-headline-sm">Desarrollo</h3>
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" />
+              </svg>
+            </div>
+            <ul class="chip-list chip-list--spacious">
+              <li class="chip">JavaScript</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">React</li>
+              <li class="chip">Node.js</li>
+              <li class="chip">NestJS</li>
+              <li class="chip">Python</li>
+              <li class="chip">FastAPI</li>
+              <li class="chip">C#</li>
+              <li class="chip">HTML / CSS</li>
+              <li class="chip">Tailwind CSS</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__head">
+              <h3 class="type-headline-sm">Datos y Bases de Datos</h3>
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5.5" rx="7" ry="2.5" />
+                <path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13" />
+                <path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5" />
+              </svg>
+            </div>
+            <ul class="chip-list chip-list--spacious">
+              <li class="chip">SQL</li>
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">MongoDB</li>
+              <li class="chip">Prisma ORM</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__head">
+              <h3 class="type-headline-sm">Automatización e IA</h3>
+              <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="8" width="16" height="11" rx="2" />
+                <path d="M12 4v4M9 13h.01M15 13h.01M9 16h6" />
+              </svg>
+            </div>
+            <ul class="chip-list chip-list--spacious">
+              <li class="chip chip--highlight">Desarrollo asistido por IA</li>
+              <li class="chip">Integración de herramientas de IA</li>
+              <li class="chip">Automatización de flujos</li>
+            </ul>
+          </article>
+
+          <article class="tech-card">
+            <div class="tech-card__head">
+              <h3 class="type-headline-sm">Sistemas y Metodologías</h3>
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="6" height="6" rx="1" />
+                <rect x="15" y="9" width="6" height="6" rx="1" />
+                <rect x="3" y="15" width="6" height="6" rx="1" />
+                <path d="M9 6h3v6h3M9 18h3v-6" />
+              </svg>
+            </div>
+            <ul class="chip-list chip-list--spacious">
+              <li class="chip">REST APIs</li>
+              <li class="chip">Integración de sistemas</li>
+              <li class="chip">Modelado de procesos</li>
+              <li class="chip">UML</li>
+              <li class="chip">POO</li>
+              <li class="chip">Git y GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="section">
+      <div class="container section__inner">
+        <div class="section-header">
+          <span class="eyebrow">PROYECTOS DESTACADOS</span>
+          <h2 class="type-headline-lg">Soluciones en acción</h2>
+          <p class="type-body-md">
+            Proyectos donde el análisis, el diseño y la tecnología se combinan para resolver necesidades concretas.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <article class="project-featured">
+            <div class="project-featured__media">
+              <img src="images/shift.png" alt="Captura de pantalla de SHIFT, plataforma digital de gestión de turnos"
+                class="project-featured__img" width="1350" height="654" loading="lazy" decoding="async">
+            </div>
+            <div class="project-featured__body">
+              <div class="project-featured__content">
+                <span class="eyebrow">PLATAFORMA SAAS · PROCESOS</span>
+                <h3 class="type-headline-md">Shift — Plataforma SaaS de Gestión de Turnos</h3>
+                <p class="type-body-md">
+                  Plataforma SaaS multi-tenant para profesionales independientes que centraliza reservas online, agenda,
+                  servicios y señas con enlace público propio, recordatorios automáticos y suscripciones integradas.
                 </p>
-                <a href="https://drive.google.com/file/d/1SjUIUtZIWCz2UQKFwWWpl-ZAADMN-2SR/view" class="btn-cv animate-pop" target="_blank" rel="noopener">CV (Español)</a>
-                <a href="https://drive.google.com/file/d/10AsZhiQrguSHE8K0Z-zTAF4xV1FXNOqi/view?usp=sharing" class="btn-cv animate-pop" target="_blank" rel="noopener">Resume (English)</a>
+                <ul class="chip-list">
+                  <li class="chip chip--muted">React</li>
+                  <li class="chip chip--muted">TypeScript</li>
+                  <li class="chip chip--muted">NestJS</li>
+                  <li class="chip chip--muted">PostgreSQL</li>
+                  <li class="chip chip--muted">Prisma</li>
+                  <li class="chip chip--muted">Mercado Pago</li>
+                  <li class="chip chip--muted">Resend</li>
+                </ul>
+              </div>
+              <footer class="project-featured__footer">
+                <a href="https://shifturnos.com" target="_blank" rel="noopener noreferrer"
+                  class="link-action link-action--primary">
+                  <span>Visitar shifturnos.com</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="caso-estudio.html?proyecto=shift" class="link-action link-action--muted">
+                  <span>Ver caso de estudio</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </footer>
             </div>
-        </section>
-        <!-- HABILIDADES -->
-        <section id="skills" class="section section--about" data-animate>
-            <div class="container">
-                <h2 class="section__title" data-i18n="section_skills">Habilidades Técnicas</h2>
-                <div class="row g-4 mb-5 justify-content-center">
-                    <h3 class="col-12 text-center mb-4" style="color: var(--color-blue);" data-i18n="skills_lang">Lenguajes</h3>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-code"></i><span>TypeScript</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="200"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="300"><i class="fab fa-python"></i><span>Python</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="400">
-                             <i class="fas fa-hashtag stack__icon--csharp"></i>
-                            <span>C#</span>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="500"><i class="fab fa-html5"></i><span>HTML</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="600"><i class="fab fa-css3-alt"></i><span>CSS/SCSS</span></div>
-                    </div>
+          </article>
 
-                </div>
-
-                <div class="row g-4 mb-5 justify-content-center">
-                    <h3 class="col-12 text-center mb-4" style="color: var(--color-blue);" data-i18n="skills_fw">Frameworks & Bibliotecas</h3>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-react"></i><span>React</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-server"></i><span>NestJS</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-wind"></i><span>Tailwind CSS</span></div>
-                    </div>
-                </div>
-
-                <div class="row g-4 mb-5 justify-content-center">
-                    <h3 class="col-12 text-center mb-4" style="color: var(--color-blue);" data-i18n="skills_db">Bases de Datos & ORM</h3>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="100"><i class="fas fa-database"></i><span>SQL</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="200"><i class="fas fa-leaf"></i><span>MongoDB</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-layer-group"></i><span>Prisma ORM</span></div>
-                    </div>
-                </div>
-
-                <div class="row g-4 justify-content-center">
-                    <h3 class="col-12 text-center mb-4" style="color: var(--color-blue);" data-i18n="skills_tools">Herramientas & Conceptos</h3>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="100"><i class="fab fa-git-alt"></i><span>Git/GitHub</span></div>
-                    </div>
-
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="300"><i class="fas fa-cubes"></i><span>POO</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="400"><i class="fas fa-project-diagram"></i><span>UML / Modelado</span></div>
-                    </div>
-                    <div class="col-6 col-md-4 col-lg-4">
-                        <div class="stack__item" data-aos="zoom-in" data-aos-delay="500"><i class="fas fa-robot"></i><span data-i18n="skill_ia">IA (Desarrollo &amp; Inv.)</span></div>
-                    </div>
-                </div>
+          <article class="project-featured">
+            <div class="project-featured__media">
+              <img src="images/papes-confort.png"
+                alt="Captura de pantalla de Papes Confort, tienda online e integración ERP"
+                class="project-featured__img" width="1024" height="569" loading="lazy" decoding="async">
             </div>
-        </section>
-        <!-- PROYECTOS -->
-        <section id="projects" class="section section--projects" data-animate>
-            <div class="container">
-                <h2 class="section__title" data-i18n="section_projects">Proyectos Destacados</h2>
-                <div class="row g-4">
-                    <div class="col-lg-6">
-                        <div class="project card h-100" data-aos="fade-up" data-aos-delay="100">
-                            <div class="card-body d-flex flex-column">
-                                <img src="./images/shift.png" alt="Shift Gestion Turnos" class="project__image">
-                                <h3 class="project__title">Shift - Gestión de Turnos (SaaS)</h3>
-                                <p class="project__description" data-i18n="role">
-                                    <strong>Rol:</strong> Fullstack Developer
-                                </p>
-                                <div class="project__meta d-flex flex-wrap gap-2">
-                                    <span class="tech-badge">React</span>
-                                    <span class="tech-badge">TypeScript</span>
-                                    <span class="tech-badge">Tailwind CSS</span>
-                                    <span class="tech-badge">NestJS</span>
-                                    <span class="tech-badge">PostgreSQL (Prisma)</span>
-                                    <span class="tech-badge">Resend</span>
-                                </div>
-                                 <div class="mt-auto d-flex justify-content-between align-items-center">
-                                    <a href="https://shifturnos.com" target="_blank" rel="noopener" class="project__repo" data-i18n="project_web"><i class="fas fa-external-link-alt"></i> Página Web</a>
-                                    <a href="https://github.com/LauuGrego/GestorTurnos" target="_blank" rel="noopener" class="project__repo" data-i18n="project_code"><i class="fab fa-github"></i> Código</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="project card h-100" data-aos="fade-up" data-aos-delay="200">
-                            <div class="card-body d-flex flex-column">
-                                <img src="./images/mpdeportes.png" class="project__image" alt="Marcapasos Deportes">
-                                <h3 class="project__title">Catálogo Web - Marcapasos Deportes</h3>
-                                <p class="project__description" data-i18n="role">
-                                    <strong>Rol:</strong> Fullstack Developer<br>
-                                </p>
-                                <div class="project__meta d-flex flex-wrap gap-2">
-                                    <span class="tech-badge">HTML</span>
-                                    <span class="tech-badge">CSS</span>
-                                    <span class="tech-badge">JavaScript</span>
-                                    <span class="tech-badge">Python(FastAPI)</span>
-                                    <span class="tech-badge">MongoDB</span>
-                                </div>
-                                <div class="mt-auto d-flex justify-content-between align-items-center">
-                                    <a href="https://web-mp-deportes-rg6d.vercel.app/index.html" target="_blank" rel="noopener" class="project__repo" data-i18n="project_catalog_mp"><i class="fas fa-external-link-alt"></i> Catálogo MP</a>
-                                    <a href="https://github.com/LauuGrego/WebMPDeportes" target="_blank" rel="noopener" class="project__repo" data-i18n="project_code_mp"><i class="fab fa-github"></i> Código MP</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="project card h-100" data-aos="fade-up" data-aos-delay="300">
-                            <div class="card-body d-flex flex-column">
-                                <img src="./images/cotito.png" class="project__image" alt="COTITO">
-                                <h3 class="project__title">Catálogo Web - COTITO</h3>
-                                <p class="project__description" data-i18n="role">
-                                    <strong>Rol:</strong> Fullstack Developer<br>
-                                </p>
-                                <div class="project__meta d-flex flex-wrap gap-2">
-                                    <span class="tech-badge">HTML</span>
-                                    <span class="tech-badge">CSS</span>
-                                    <span class="tech-badge">JavaScript</span>
-                                    <span class="tech-badge">Python(FastAPI)</span>
-                                    <span class="tech-badge">MongoDB</span>
-                                </div>
-                                <div class="mt-auto d-flex justify-content-between align-items-center">
-                                    <a href="https://cotitokids.netlify.app" target="_blank" rel="noopener" class="project__repo" data-i18n="project_catalog_cotito"><i class="fas fa-external-link-alt"></i> Catálogo COTITO</a>
-                                    <a href="https://github.com/LauuGrego/WebCOTITO" target="_blank" rel="noopener" class="project__repo" data-i18n="project_code_cotito"><i class="fab fa-github"></i> Código COTITO</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="project card h-100" data-aos="fade-up" data-aos-delay="600">
-                            <div class="card-body d-flex flex-column">
-                                <img src="./images/landingdental.png" alt="Landing Pages" class="project__image">
-                                <h3 class="project__title">Landing Pages</h3>
-                                <p class="project__description" data-i18n="role_front">
-                                    <strong>Rol:</strong> Frontend Developer<br>
-                                </p>
-                                <div class="project__meta d-flex flex-wrap gap-2">
-                                    <span class="tech-badge">HTML</span>
-                                    <span class="tech-badge">CSS</span>
-                                    <span class="tech-badge">JavaScript</span>
-                                </div>
-                                <div class="mt-auto d-flex justify-content-between align-items-center">
-                                    <a href="https://landinginformativaejemplo.netlify.app/" target="_blank" rel="noopener" class="project__repo" data-i18n="project_dental"><i class="fas fa-external-link-alt"></i> Landing Dental</a>
-                                    <a href="https://github.com/LauuGrego/LandingEjemplo" target="_blank" rel="noopener" class="project__repo" data-i18n="project_code_dental"><i class="fab fa-github"></i> Código Dental</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="project card h-100" data-aos="fade-up" data-aos-delay="600">
-                            <div class="card-body d-flex flex-column">
-                                <img src="./images/pandemonium.png" alt="Radio Pandemonium" class="project__image">
-                                <h3 class="project__title">Radio Web - Pandemonium</h3>
-                                <p class="project__description" data-i18n="role">
-                                    <strong>Rol:</strong> Fullstack Developer<br>
-                                </p>
-                                <div class="project__meta d-flex flex-wrap gap-2">
-                                    <span class="tech-badge">HTML</span>
-                                    <span class="tech-badge">CSS</span>
-                                    <span class="tech-badge">JavaScript(Node.js)</span>
-                                </div>
-                                <div class="mt-auto d-flex justify-content-between align-items-center">
-                                    <a href="https://pandemoniumradio.netlify.app" target="_blank" rel="noopener" class="project__repo" data-i18n="project_view_site"><i class="fas fa-external-link-alt"></i> Ver sitio</a>
-                                    <a href="https://github.com/LauuGrego/Pandemonium" target="_blank" rel="noopener" class="project__repo" data-i18n="project_code"><i class="fab fa-github"></i> Código</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <div class="project-featured__body">
+              <div class="project-featured__content">
+                <span class="eyebrow">E-COMMERCE · INTEGRACIÓN DE SISTEMAS</span>
+                <h3 class="type-headline-md">Papes Confort — Tienda Online e Integración ERP</h3>
+                <p class="type-body-md">
+                  Plataforma de comercio electrónico e integración de catálogo para Papes Confort. Conecta el sistema de
+                  gestión local GesCom con la tienda web, el checkout online y el panel administrativo para centralizar
+                  stock, precios y pedidos.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip chip--muted">Next.js</li>
+                  <li class="chip chip--muted">TypeScript</li>
+                  <li class="chip chip--muted">Node.js / Express</li>
+                  <li class="chip chip--muted">PostgreSQL / Prisma</li>
+                  <li class="chip chip--muted">MySQL (GesCom)</li>
+                  <li class="chip chip--muted">Mobbex API</li>
+                  <li class="chip chip--muted">Cloudinary</li>
+                </ul>
+              </div>
+              <footer class="project-featured__footer">
+                <a href="https://www.papesconfort.com.ar" target="_blank" rel="noopener noreferrer"
+                  class="link-action link-action--primary">
+                  <span>Visitar papesconfort.com.ar</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="caso-estudio.html?proyecto=papes-confort" class="link-action link-action--muted">
+                  <span>Ver caso de estudio</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </footer>
+            </div>
+          </article>
 
+          <div class="projects-grid">
+            <article class="project-card project-card--secondary">
+              <div>
+                <div class="project-card__media">
+                  <img src="images/pandemonium-radio.jpg" alt="Captura de pantalla de Pandemonium Radio"
+                    class="project-card__img" width="1024" height="432" loading="lazy" decoding="async">
                 </div>
-            </div>
-        </section>
-        <!-- CERTIFICADOS -->
-        <section id="certificates" class="section section--certificates" data-animate>
-            <div class="container">
-                <h2 class="section__title" data-i18n="section_certs">Certificados</h2>
-                <div class="row g-4">
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1fNUkjHX67Cbui3cGJEpOIvs57ceicfX4/view?usp=sharing" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> 2025 Global Conversations Certificate
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1XpCk7mS8zcF-TepmFuKKHDArxobdB6l4/view?usp=sharing" target="_blank" rel="noopener" data-i18n="cert_eng">
-                                <i class="fas fa-file-pdf"></i> Certificado Inglés B1+
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1vAcGSIiUqnAGxSyOlA61kbNW0FEN8nF0/view?usp=sharing" target="_blank" rel="noopener" data-i18n="cert_time">
-                                <i class="fas fa-file-pdf"></i> Certificado Charla Gestión Del Tiempo
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1frjh4tPYFo_NUZaa5K-jH1Z5UypO40LA/view?usp=sharing" target="_blank" rel="noopener" data-i18n="cert_hacklab">
-                                <i class="fas fa-file-pdf"></i> Certificado HackLab 2024
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1goc01jW_6d7HkGYj--gwVHJTllbQRqPp/view?usp=sharing" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> CISCO - Introduction to Cybersecurity
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1IQAVcTHaw7zs0vEf73w1YgopvYePa1E9/view?usp=sharing" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> CISCO - Cybersecurity Essentials
-                            </a>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="certificate-item">
-                            <a href="https://drive.google.com/file/d/1isUrkCHWMw4V9Fz4NJ4uAL4ubtQ7fu0-/view?usp=drive_link" target="_blank" rel="noopener">
-                                <i class="fas fa-file-pdf"></i> CISCO - Networking Essentials
-                            </a>
-                        </div>
-                    </div>
+                <div class="project-card__body">
+                  <span class="eyebrow eyebrow--secondary">RADIO ONLINE · AUTOMATIZACIÓN</span>
+                  <h3 class="type-headline-sm">Pandemonium Radio — Emisora web y portal de noticias</h3>
+                  <p class="type-body-md">
+                    Aplicación web progresiva (PWA) para una radio online independiente que combina transmisión de audio
+                    en vivo con un portal de noticias automatizado, desplegada sin backend permanente.
+                  </p>
+                  <ul class="chip-list">
+                    <li class="chip chip--muted">HTML5</li>
+                    <li class="chip chip--muted">CSS3</li>
+                    <li class="chip chip--muted">JavaScript</li>
+                    <li class="chip chip--muted">Bootstrap 5</li>
+                    <li class="chip chip--muted">Node.js</li>
+                    <li class="chip chip--muted">GitHub Actions</li>
+                    <li class="chip chip--muted">PWA</li>
+                  </ul>
                 </div>
-            </div>
-        </section>
-        <!-- TESTIMONIOS / PRUEBAS SOCIALES 
-        <section id="testimonials" class="section section--testimonials" data-animate>
-            <div class="container">
-                <h2 class="section__title">Testimonios</h2>
-                <div class="testimonials__list">
-                    <blockquote class="testimonial">
-                        <p>"Lautaro demostró gran compromiso y profesionalismo en el desarrollo de nuestros sistemas internos."</p>
-                        <footer>- Profesor/a o Cliente (puedes agregar nombre real)</footer>
-                    </blockquote>
-                       <blockquote class="testimonial">
-                        <p>"Lautaro demostró gran compromiso y profesionalismo en el desarrollo de nuestros sistemas internos."</p>
-                        <footer>- Profesor/a o Cliente (puedes agregar nombre real)</footer>
-                    </blockquote>
-                       <blockquote class="testimonial">
-                        <p>"Lautaro demostró gran compromiso y profesionalismo en el desarrollo de nuestros sistemas internos."</p>
-                        <footer>- Profesor/a o Cliente (puedes agregar nombre real)</footer>
-                    </blockquote>
-                </div>
-            </div>
-        </section>-->
-        <!-- CONTACTO -->
-        <section id="contact" class="section section--contact" data-animate>
-            <div class="container">
-                <h2 class="section__title" data-i18n="section_contact">Contacto</h2>
-                <div class="contact__icons">
-                    <a href="mailto:lautarogrego@gmail.com" class="contact__icon" title="Email" target="_blank" rel="noopener"><i class="fas fa-envelope"></i></a>
-                    <a href="https://github.com/LauuGrego" target="_blank" rel="noopener" class="contact__icon" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/lautaro-gregoraschuk-8a9292301/" target="_blank" rel="noopener" class="contact__icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                </div>
-                <form class="contact__form animate-pop"
-                      action="https://formspree.io/f/xkgbrrol" 
-                      method="POST">
-                    <div class="row">
-                        <div class="col-md-6 mb-3">
-                            <label for="name" class="form-label" data-i18n="contact_name_label">Nombre</label>
-                            <input 
-                                type="text" 
-                                class="form-control"
-                                id="name"
-                                name="name" 
-                                placeholder="Ingresa tu nombre" 
-                                required
-                                minlength="2"
-                                autocomplete="name"
-                                data-i18n="contact_name_ph">
-                        </div>
-                        <div class="col-md-6 mb-3">
-                            <label for="email" class="form-label" data-i18n="contact_email_label">Correo electrónico</label>
-                            <input 
-                                type="email" 
-                                class="form-control"
-                                id="email"
-                                name="email" 
-                                placeholder="tu@email.com" 
-                                required
-                                autocomplete="email">
-                        </div>
-                    </div>
-                    <div class="mb-3">
-                        <label for="message" class="form-label" data-i18n="contact_message_label">Mensaje</label>
-                        <textarea 
-                            class="form-control"
-                            id="message"
-                            name="message" 
-                            placeholder="¿En qué puedo ayudarte?" 
-                            rows="4" 
-                            required
-                            minlength="10"
-                            data-i18n="contact_message_ph"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary" data-i18n="contact_submit">
-                        <i class="fas fa-paper-plane"></i> Enviar mensaje
-                    </button>
-                </form>
-            </div>
-        </section>
-    </main>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    <script>
-        ScrollOut({
-            targets: '[data-scroll]',
-            once: true
-        });
-    </script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init({
-            duration: 800,
-            once: true,      
-            mirror: false,   
-            offset: 100,
-            disable: 'mobile'
-        });
-    </script>
-    <script>
+              </div>
+              <footer class="project-card__footer">
+                <a href="https://pandemoniumradio.netlify.app/" target="_blank" rel="noopener noreferrer"
+                  class="link-action link-action--primary">
+                  <span>Escuchar en vivo</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="caso-estudio.html?proyecto=pandemonium" class="link-action link-action--muted">
+                  <span>Ver caso de estudio</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </footer>
+            </article>
 
-    if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('in-view');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.15 });
-        document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
-    } else {
-        document.querySelectorAll('[data-animate]').forEach(el => el.classList.add('in-view'));
-    }
-    </script>
-    <script src="js/i18n.js"></script>
+            <article class="project-card">
+              <div>
+                <div class="project-card__media">
+                  <img src="images/estudio-ponce.jpg" alt="Captura de pantalla de Estudio Jurídico Ponce"
+                    class="project-card__img" width="1024" height="575" loading="lazy" decoding="async">
+                </div>
+                <div class="project-card__body">
+                  <span class="eyebrow">LANDING JAMSTACK · DERIVACIÓN DIGITAL</span>
+                  <h3 class="type-headline-sm">Estudio Jurídico Ponce — Landing de Derivación por WhatsApp</h3>
+                  <p class="type-body-md">
+                    Landing page estática orientada a conversión directa por WhatsApp para el Estudio Jurídico Ponce
+                    &amp;
+                    Asoc. en Entre Ríos. Organiza la consulta inicial según el tipo de caso laboral o general y
+                    centraliza
+                    ubicación, mapa y código QR.
+                  </p>
+                  <ul class="chip-list">
+                    <li class="chip chip--muted">HTML5</li>
+                    <li class="chip chip--muted">Tailwind CSS</li>
+                    <li class="chip chip--muted">JavaScript ES6+</li>
+                    <li class="chip chip--muted">SVG / Canvas</li>
+                    <li class="chip chip--muted">Google Maps Embed</li>
+                    <li class="chip chip--muted">JSON-LD / Open Graph</li>
+                    <li class="chip chip--muted">Cloudflare Pages / Vercel</li>
+                  </ul>
+                </div>
+              </div>
+              <footer class="project-card__footer">
+                <a href="https://estudiouriel.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="link-action link-action--primary">
+                  <span>Visitar sitio</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="caso-estudio.html?proyecto=estudio-juridico-ponce" class="link-action link-action--muted">
+                  <span>Ver caso de estudio</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formación -->
+    <section id="formacion" class="section">
+      <div class="container section__inner">
+        <div class="section-header">
+          <span class="eyebrow">TRAYECTORIA ACADÉMICA</span>
+          <h2 class="type-headline-lg">Formación y aprendizaje continuo</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="degree-card">
+            <div class="degree-card__main">
+              <div class="degree-card__top">
+                <span class="eyebrow">EN CURSO · ESTUDIANTE AVANZADO</span>
+                <svg class="icon icon--lg icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3L2 8l10 5 10-5-10-5z" />
+                  <path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5" />
+                </svg>
+              </div>
+              <h3 class="type-headline-md">Ingeniería en Sistemas de Información</h3>
+              <p class="degree-card__institution">Universidad Tecnológica Nacional (UTN)</p>
+              <p class="type-body-md">
+                Formación orientada al análisis de sistemas, diseño de procesos organizacionales, ingeniería de
+                software, bases de datos y gestión de proyectos tecnológicos.
+              </p>
+            </div>
+
+            <div class="degree-card__cv">
+              <span class="type-mono-sm" style="color: var(--color-on-surface-variant);">CURRÍCULUM VITAE</span>
+              <div class="cv-actions">
+                <a href="https://drive.google.com/file/d/1SjUIUtZIWCz2UQKFwWWpl-ZAADMN-2SR/view" target="_blank"
+                  rel="noopener noreferrer" class="btn btn--surface-high btn--sm">
+                  <svg class="icon icon--sm icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 2v6h6M8 13h8M8 17h5" />
+                  </svg>
+                  <span>CV (Español)</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="https://drive.google.com/file/d/10AsZhiQrguSHE8K0Z-zTAF4xV1FXNOqi/view?usp=sharing"
+                  target="_blank" rel="noopener noreferrer" class="btn btn--surface-high btn--sm">
+                  <svg class="icon icon--sm icon--secondary" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 2v6h6M8 13h8M8 17h5" />
+                  </svg>
+                  <span>Resume (English)</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <div class="cert-stack">
+            <article class="cert-group-card">
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 2px;">
+                <path
+                  d="M12 2l2.6 2.2 3.4-.3.9 3.3 2.9 1.8-1.4 3.1 1.4 3.1-2.9 1.8-.9 3.3-3.4-.3L12 22l-2.6-2.2-3.4.3-.9-3.3-2.9-1.8L3.6 12 2.2 8.9l2.9-1.8.9-3.3 3.4.3L12 2z" />
+                <path d="M9 12.2l2 2 4-4.2" />
+              </svg>
+              <div class="cert-group-card__body">
+                <h4 class="type-title-md">Redes y Ciberseguridad — Cisco Networking Academy</h4>
+                <ul class="cert-list">
+                  <li>
+                    <a href="https://drive.google.com/file/d/1isUrkCHWMw4V9Fz4NJ4uAL4ubtQ7fu0-/view?usp=drive_link"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>Conceptos básicos de redes</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1IQAVcTHaw7zs0vEf73w1YgopvYePa1E9/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>Fundamentos de Ciberseguridad</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1goc01jW_6d7HkGYj--gwVHJTllbQRqPp/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>Introduction to Cybersecurity</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="cert-group-card">
+              <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 2px;">
+                <path
+                  d="M12 2l2.6 2.2 3.4-.3.9 3.3 2.9 1.8-1.4 3.1 1.4 3.1-2.9 1.8-.9 3.3-3.4-.3L12 22l-2.6-2.2-3.4.3-.9-3.3-2.9-1.8L3.6 12 2.2 8.9l2.9-1.8.9-3.3 3.4.3L12 2z" />
+                <path d="M9 12.2l2 2 4-4.2" />
+              </svg>
+              <div class="cert-group-card__body">
+                <h4 class="type-title-md">Congresos, Competencias y Eventos — UTN</h4>
+                <ul class="cert-list">
+                  <li>
+                    <a href="https://drive.google.com/file/d/1Qvexxw1zm8xAcoEHwMp_CHgyytKf6bb5/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>CACIC 2026 — Colaborador Técnico (UTN FRCU / RedUNCI)</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1_xK5-OF5U9waX959zkVE6OmC_Q_YY0xv/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>CACIC 2026 — Taller: Programación sobre la máquina cuántica</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1frjh4tPYFo_NUZaa5K-jH1Z5UypO40LA/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>HACKLAB UTN 2024 — Competencia de Ciberseguridad</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1vAcGSIiUqnAGxSyOlA61kbNW0FEN8nF0/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link">
+                      <span>UTN FRCU — Gestión del tiempo para emprendedores</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="cert-group-card">
+              <svg class="icon icon--secondary" viewBox="0 0 24 24" aria-hidden="true" style="margin-top: 2px;">
+                <path
+                  d="M12 2l2.6 2.2 3.4-.3.9 3.3 2.9 1.8-1.4 3.1 1.4 3.1-2.9 1.8-.9 3.3-3.4-.3L12 22l-2.6-2.2-3.4.3-.9-3.3-2.9-1.8L3.6 12 2.2 8.9l2.9-1.8.9-3.3 3.4.3L12 2z" />
+                <path d="M9 12.2l2 2 4-4.2" />
+              </svg>
+              <div class="cert-group-card__body">
+                <h4 class="type-title-md">Idiomas y Comunicación Global</h4>
+                <ul class="cert-list">
+                  <li>
+                    <a href="https://drive.google.com/file/d/1fNUkjHX67Cbui3cGJEpOIvs57ceicfX4/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link cert-link--secondary">
+                      <span>DePaul University — 2025 Global Conversations Series</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://drive.google.com/file/d/1XpCk7mS8zcF-TepmFuKKHDArxobdB6l4/view?usp=sharing"
+                      target="_blank" rel="noopener noreferrer" class="cert-link cert-link--secondary">
+                      <span>UTN FRCU — Inglés comunicativo y académico (B1+)</span>
+                      <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8" />
+                      </svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section">
+      <div class="container section__inner">
+        <div class="contact-shell">
+          <div class="contact-info">
+            <div class="contact-info__text">
+              <span class="eyebrow">CONTACTO</span>
+              <h2 class="type-headline-lg">
+                Las buenas soluciones empiezan con una conversación.
+              </h2>
+              <p class="type-body-md">
+                Estoy interesado en conectar con personas y equipos que busquen desarrollar ideas, mejorar procesos o
+                explorar nuevas posibilidades a través de la tecnología.
+              </p>
+            </div>
+
+            <div class="contact-channels">
+              <a href="mailto:lautarogrego@gmail.com" class="contact-email">
+                <svg class="icon icon--primary" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" />
+                </svg>
+                <span>lautarogrego@gmail.com</span>
+              </a>
+
+              <div class="contact-socials">
+                <a href="https://www.linkedin.com/in/lautaro-gregoraschuk-8a9292301/" target="_blank"
+                  rel="noopener noreferrer" class="btn btn--surface-high">
+                  <span>LinkedIn</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+                <a href="https://github.com/LauuGrego" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--surface-high">
+                  <span>GitHub</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contact-form" class="contact-form" action="https://formspree.io/f/xkgbrrol" method="POST"
+              novalidate>
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="contact-name" class="field__label">Nombre</label>
+                  <input id="contact-name" name="name" type="text" required minlength="2" autocomplete="name"
+                    placeholder="Tu nombre" class="field__control" aria-describedby="contact-name-error"
+                    aria-invalid="false">
+                  <p id="contact-name-error" class="field__error" role="alert"></p>
+                </div>
+
+                <div class="field">
+                  <label for="contact-email" class="field__label">Correo electrónico</label>
+                  <div class="field__input-wrap">
+                    <svg class="icon field__icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="M3 7l9 6 9-6" />
+                    </svg>
+                    <input id="contact-email" name="email" type="email" required inputmode="email" autocomplete="email"
+                      placeholder="tu@email.com" class="field__control field__control--with-icon"
+                      aria-describedby="contact-email-error" aria-invalid="false">
+                  </div>
+                  <p id="contact-email-error" class="field__error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-message" class="field__label">Mensaje</label>
+                <textarea id="contact-message" name="message" rows="4" required minlength="10"
+                  placeholder="Contame brevemente sobre tu idea, proceso o proyecto..."
+                  class="field__control field__control--textarea" aria-describedby="contact-message-error"
+                  aria-invalid="false"></textarea>
+                <p id="contact-message-error" class="field__error" role="alert"></p>
+              </div>
+
+              <div class="form-actions">
+                <button id="contact-submit" type="submit" class="btn btn--primary btn--full-mobile">
+                  <span id="contact-submit-label">Contactarme</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                  </svg>
+                </button>
+              </div>
+
+              <div id="contact-status" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span class="type-body-sm">
+        © 2026 Lautaro Gregoraschuk Schmidt · Tecnología y Soluciones Digitales
+      </span>
+      <span class="type-mono-sm" style="color: var(--color-on-surface-variant);">
+        Entender · Optimizar · Automatizar · Construir
+      </span>
+    </div>
+  </footer>
+
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/hero-diagram.js"></script>
+  <script defer src="js/contact-form.js"></script>
+  <script defer src="js/main.js"></script>
 </body>
+
 </html>
